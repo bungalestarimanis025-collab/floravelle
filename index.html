@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Floravelle | Floral Boutique</title>
+<style>
+    * { box-sizing: border-box; }
+    body {
+        margin: 0;
+        font-family: Georgia, 'Times New Roman', serif;
+        background: #f6f2e9;
+        color: #344b3d;
+    }
+    header {
+        background: #344b3d;
+        color: #fffaf0;
+        padding: 24px 18px;
+        text-align: center;
+    }
+    header .small { letter-spacing: 4px; font-size: 12px; }
+    header h1 { margin: 8px 0; font-size: 38px; font-weight: normal; }
+    header p { margin: 0; font-family: Arial, sans-serif; font-size: 13px; }
+    nav {
+        background: #e6d8c5;
+        text-align: center;
+        padding: 12px;
+        font-family: Arial, sans-serif;
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+    nav a { color: #344b3d; text-decoration: none; margin: 0 12px; }
+    .hero {
+        max-width: 920px;
+        margin: 28px auto;
+        padding: 0 18px;
+        display: flex;
+        gap: 25px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .hero img {
+        width: 100%;
+        max-width: 340px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+    .intro { flex: 1; min-width: 240px; }
+    .intro h2 { font-size: 30px; font-weight: normal; margin: 0 0 12px; }
+    .intro p { font-family: Arial, sans-serif; line-height: 1.7; font-size: 14px; }
+    .section {
+        max-width: 920px;
+        margin: 25px auto;
+        padding: 24px 18px;
+        text-align: center;
+    }
+    .section h2 { font-weight: normal; font-size: 27px; margin: 0 0 8px; }
+    .section .desc { font-family: Arial, sans-serif; font-size: 13px; color: #68766a; }
+    .cards {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+    .card {
+        background: #fffdf7;
+        border: 1px solid #e4dacb;
+        padding: 20px;
+        width: 250px;
+        border-radius: 5px;
+    }
+    .card h3 { font-weight: normal; margin: 0 0 8px; }
+    .card p { font: 13px/1.6 Arial, sans-serif; }
+    .btn {
+        display: inline-block;
+        background: #a56f58;
+        color: white;
+        padding: 11px 20px;
+        text-decoration: none;
+        border-radius: 3px;
+        margin: 7px 5px;
+        font: bold 13px Arial, sans-serif;
+    }
+    .btn:hover { background: #80523f; }
+    .form-wrap {
+        max-width: 540px;
+        margin: 0 auto 35px;
+        background: #fffdf7;
+        border: 1px solid #e4dacb;
+        padding: 24px;
+        text-align: left;
+        border-radius: 5px;
+    }
+    label { display: block; margin: 12px 0 6px; font: bold 13px Arial, sans-serif; }
+    input, textarea {
+        width: 100%;
+        padding: 11px;
+        border: 1px solid #cfc5b6;
+        border-radius: 3px;
+        font: 14px Arial, sans-serif;
+        background: #fff;
+    }
+    button {
+        width: 100%;
+        margin-top: 16px;
+        padding: 12px;
+        border: 0;
+        background: #344b3d;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+    footer {
+        background: #344b3d;
+        color: #fffaf0;
+        text-align: center;
+        padding: 18px;
+        font: 12px Arial, sans-serif;
+    }
+    @media (max-width: 600px) {
+        header h1 { font-size: 31px; }
+        nav a { display: inline-block; margin: 5px 8px; }
+        .hero { justify-content: center; text-align: center; }
+    }
+</style>
+</head>
+<body>
+<header>
+    <div class="small">FLOWERS • MOMENTS • MEMORIES</div>
+    <h1>Floravelle</h1>
+    <p>Every bouquet tells a beautiful story</p>
+</header>
+
+<nav>
+    <a href="#home">BERANDA</a>
+    <a href="#koleksi">KOLEKSI</a>
+    <a href="#tugas">TUGAS KULIAH</a>
+    <a href="#kontak">KONTAK</a>
+</nav>
+
+<div class="hero" id="home">
+    <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=900" alt="Rangkaian bunga berwarna lembut">
+    <div class="intro">
+        <h2>Keindahan dalam Setiap Rangkaian</h2>
+        <p>Selamat datang di Floravelle, toko bunga yang menghadirkan rangkaian cantik untuk menemani berbagai momen spesial. Mulai dari ulang tahun, wisuda, hari jadi, hingga hadiah sederhana untuk orang tersayang.</p>
+        <p>Kami percaya bahwa bunga dapat menyampaikan perasaan tanpa harus banyak kata.</p>
+        <a class="btn" href="#koleksi">LIHAT KOLEKSI</a>
+    </div>
+</div>
+
+<section class="section" id="koleksi">
+    <h2>Our Flower Collection</h2>
+    <p class="desc">Pilihan rangkaian untuk setiap momen berharga.</p>
+    <div class="cards">
+        <div class="card">
+            <h3>Sweet Rose</h3>
+            <p>Rangkaian mawar yang manis untuk menyampaikan kasih sayang.</p>
+        </div>
+        <div class="card">
+            <h3>Blooming Day</h3>
+            <p>Buket warna cerah untuk hadiah ulang tahun dan wisuda.</p>
+        </div>
+        <div class="card">
+            <h3>Elegant White</h3>
+            <p>Perpaduan bunga bernuansa putih dengan tampilan sederhana.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="tugas">
+    <h2>Dokumen Tugas</h2>
+    <p class="desc">Klik tombol di bawah untuk membuka dokumen tugas.</p>
+    <a class="btn" href="https://drive.google.com/drive/folders/1behoCedgVZBaOdyYbWUJVZuofqoodxg6" target="_blank">BUKA FOLDER TUGAS</a>
+    <p class="desc">Klik tombol di atas untuk melihat dan membuka dokumen tugas yang tersimpan di Google Drive.</p>
+</section>
+
+<section class="section" id="kontak">
+    <h2>Hubungi Floravelle</h2>
+    <p class="desc">Tinggalkan informasi agar kami dapat menghubungi Anda.</p>
+    <div class="form-wrap">
+        <form onsubmit="alert('Terima kasih! Data berhasil diisi.'); return false;">
+            <label for="nama">Nama lengkap</label>
+            <input id="nama" type="text" placeholder="Masukkan nama Anda" required>
+            <label for="telepon">Nomor telepon</label>
+            <input id="telepon" type="tel" placeholder="Masukkan nomor telepon" required>
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" rows="3" placeholder="Tulis pesan Anda"></textarea>
+            <button type="submit">KIRIM</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>Website dibuat oleh Bunga Lestari</p>
+    <p>Nama: Bunga Lestari | Kelas: 2EA08 | NPM: 10225340</p>
+    <p>© 2026 Floravelle Floral Boutique</p>
+</footer>
+</body>
+</html>
